@@ -1,45 +1,28 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
-*.so
-.Python
-
-# Virtual environments
+*.log
 venv/
 .venv/
-env/
 
-# Django
-db.sqlite3
-db.sqlite3-journal
-backend/db.sqlite3
+# Django database and uploads
+*.sqlite3
 backend/media/
 backend/staticfiles/
 
-# Environment variables and secrets
+# Environment secrets
 .env
 .env.*
 !.env.example
 backend/.env
 backend/.env.*
-!backend/.env.example
 
-# Node / React
+# Node
 node_modules/
 frontend/node_modules/
+dist/
 frontend/dist/
-frontend/build/
-frontend/.vite/
 
-# Logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-
-# Editors and operating systems
+# IDE
 .vscode/
 .idea/
-.DS_Store
-Thumbs.db

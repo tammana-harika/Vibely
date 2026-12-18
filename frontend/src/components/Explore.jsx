@@ -54,9 +54,7 @@ function Explore({ token, onOpenProfile }) {
 
   const getImageUrl = (url) => {
     if (!url) return "";
-    return url.startsWith("http")
-      ? url
-      : `http://127.0.0.1:8000${url}`;
+    return `${window.location.origin}${url}`;
   };
 
   const handleOpenCreator = (post) => {

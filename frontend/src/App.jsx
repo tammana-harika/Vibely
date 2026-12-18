@@ -171,9 +171,10 @@ function App() {
   // REAL-TIME WEBSOCKET NOTIFICATIONS
   useEffect(() => {
     if (!token) return;
-
+    const WS_URL = `${window.location.protocol === "https:" ? "wss" :
+    "ws"}://${window.location.host}`;
     const socket = new WebSocket(
-      `ws://127.0.0.1:8000/ws/notifications/?token=${encodeURIComponent(token)}`
+      `${WS_URL}/ws/notifications/?token=${encodeURIComponent(token)}`
     );
 
     socket.onopen = () => {
